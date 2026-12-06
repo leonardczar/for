@@ -172,3 +172,5 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .pair{display:grid;grid-template-columns:.75fr 1.25fr;gap:28px;align-items:start}
 .pair .tall img{aspect-ratio:3/5;object-fit:cover;object-position:top}
 @media (max-width:980px){.case,.pair{grid-template-columns:1fr}.pair .tall{max-width:360px}}
+.case.even{grid-template-columns:1fr 1fr}
+@media (max-width:980px){.case.even{grid-template-columns:1fr}}
