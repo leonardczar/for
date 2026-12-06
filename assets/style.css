@@ -167,3 +167,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .grid-mo{grid-template-columns:1fr 1fr 2fr}
 @media (max-width:980px){.grid-mo{grid-template-columns:1fr 1fr}.grid-mo .wide-card{grid-column:1/-1}}
 @media (max-width:520px){.grid-mo{grid-template-columns:1fr}}
+.case{display:grid;grid-template-columns:1fr 1.6fr;gap:24px;align-items:start}
+.case img,.pair img{width:100%;border-radius:12px;display:block}
+.pair{display:grid;grid-template-columns:.75fr 1.25fr;gap:28px;align-items:start}
+.pair .tall img{aspect-ratio:3/5;object-fit:cover;object-position:top}
+@media (max-width:980px){.case,.pair{grid-template-columns:1fr}.pair .tall{max-width:360px}}
