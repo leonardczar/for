@@ -174,3 +174,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media (max-width:980px){.case,.pair{grid-template-columns:1fr}.pair .tall{max-width:360px}}
 .case.even{grid-template-columns:1fr 1fr}
 @media (max-width:980px){.case.even{grid-template-columns:1fr}}
+/* ===== Unified page: one section per segment, each with its own accent ===== */
+.seg-clinics{--lime:#4FB3FF}
+.seg-schools{--lime:#34D399}
+.seg-restaurants{--lime:#FF5A47}
+.seg-businesses{--lime:#FFC233}
+.segbar{position:sticky;top:70px;z-index:40;background:rgba(17,17,16,.92);backdrop-filter:blur(12px);border-top:1px solid var(--line-d);border-bottom:1px solid var(--line-d)}
+.segbar .wrap{display:flex;gap:10px;align-items:center;height:58px;overflow-x:auto;scrollbar-width:none}
+.segbar .wrap::-webkit-scrollbar{display:none}
+.segbar span{color:var(--mute-d);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin-right:6px;white-space:nowrap}
+.segbar a,.segpills a{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none;font-weight:650;font-size:15px;color:#F4F3EE;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line-d);transition:background .2s,border-color .2s,color .2s}
+.segbar a i,.segpills a i{width:10px;height:10px;border-radius:50%;background:var(--lime)}
+.segbar a:hover,.segpills a:hover{border-color:var(--lime)}
+.segbar a.on{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.segbar a.on i{background:var(--ink)}
+.segpills{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.seg-intro{padding:120px 0 56px}
+.seg-intro .tag{display:inline-flex;align-items:center;gap:10px;font-family:Archivo;font-weight:800;font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);background:var(--lime);border-radius:999px;padding:8px 18px;margin-bottom:26px}
+.seg-intro .work-head{margin-bottom:0}
+.seg-intro + .seg-body{padding-top:0}
+.seg-body{padding-bottom:110px}
+.seg-light{padding:90px 0}
+.seg .ideas li:before{background:var(--lime)}
+[id]{scroll-margin-top:126px}
