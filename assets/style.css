@@ -579,3 +579,5 @@ nav .brand i{border-color:#FF7A14}
 @media (max-width:520px){.me img{width:190px}.hero2 h1{font-size:38px}.stats li{padding:12px 8px}}
 .feature .card.rv{opacity:1;transform:none}
 nav .links a.btn{opacity:1}
+
+.grid4 .post img{height:auto;aspect-ratio:1080/1220}
